@@ -48,7 +48,7 @@ AIMA (Chapter 4) describes several variations of local search algorithms, includ
 In the context of the Snake Game, I plan to explore the following:
 * **Stochastic Local Search**
 * **Genetic Algorithms**
-* **Tabu Search**
+* **Beam Search**
 
 ## References
 
